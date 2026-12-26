@@ -14,7 +14,7 @@ module.exports.config = {
     name: "joinNoti",
     eventType: ["log:subscribe"],
     version: "2.7.0",
-    credits: "SHAHADAT SAHU",
+    credits: "RTZ RATUL",
     description: "Bot join notification with Canvas banner",
     dependencies: {
         axios: "",
@@ -529,7 +529,7 @@ async function createBotJoinBanner(
     let displayBotName =
         String(
             botName ||
-                "SHAHADAT CHAT BOT"
+                "RATUL CHAT BOT"
         ).trim();
 
     if (
@@ -1145,7 +1145,7 @@ module.exports.run =
             const botName =
                 String(
                     global.config.BOTNAME ||
-                        "SHAHADAT CHAT BOT"
+                        "RTZ RATUL"
                 ).trim();
 
             try {
@@ -1216,13 +1216,13 @@ ${botPrefix}Help
 ${botPrefix}Info
 ${botPrefix}Admin
 
-★ যেকোনো অভিযোগ অথবা হেল্প এর জন্য এডমিন 𝐒𝐡𝐚𝐡𝐚𝐝𝐚𝐭 কে নক করতে পারেন ★
+★ যেকোনো অভিযোগ অথবা হেল্প এর জন্য এডমিন রাতুল কে নক করতে পারেন ★
 
 ➤𝐌𝐞𝐬𝐬𝐞𝐧𝐠𝐞𝐫: https://m.me/100044713412032
-➤𝐖𝐡𝐚𝐭𝐬𝐀𝐩𝐩: https://wa.me/8801882333052
+➤𝐖𝐡𝐚𝐭𝐬𝐀𝐩𝐩: https://wa.me/8801610386604
 
 ❖⋆═══════════════════════⋆❖
-          𝐁𝐨𝐭 𝐎𝐰𝐧𝐞𝐫 ➢ 𝐒𝐇𝐀𝐇𝐀𝐃𝐀𝐓 𝐒𝐀𝐇𝐔`;
+          𝐁𝐨𝐭 𝐎𝐰𝐧𝐞𝐫 ➢ 𝗥𝗧𝗭 𝗥𝗔𝗧𝗨𝗟`;
 
             return api.sendMessage(
                 {
